@@ -6,7 +6,7 @@
 
 |Package Name|URL|Description|
 |---|---|---|
-|eslint|---|ー|
+|`eslint`|---|ー|
 |`@typescript-eslint/eslint-plugin`|---|ー|
 
 
