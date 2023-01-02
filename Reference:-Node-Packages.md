@@ -4,10 +4,14 @@
 
 ### Dev Dependencies
 
-- @typescript-eslint/eslint-plugin
-- eslint
+|Package Name|URL|Description|
+|---|---|---|
+|eslint|---|ー|
+|`@typescript-eslint/eslint-plugin`|---|ー|
+
+
 - eslint-config-prettier
-- eslint-config-standard-with-typescript
+
 - eslint-plugin-import
   - > importの順番をルール化して、自動で整列してくれる
 - eslint-plugin-n
