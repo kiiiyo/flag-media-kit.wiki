@@ -15,5 +15,6 @@
 
 ### Media Site
 
+- https://www.techno-edge.net/
 - https://www.neweconomy.jp/
 - https://signal.diamond.jp/
