@@ -14,4 +14,5 @@
 
 ### Media Site
 
+- https://www.neweconomy.jp/
 - https://signal.diamond.jp/
