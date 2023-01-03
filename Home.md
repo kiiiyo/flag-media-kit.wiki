@@ -8,4 +8,10 @@
 
 ## Research
 
-- 
+## UI
+
+- [動くWebデザイン アイディア帳](https://coco-factory.jp/ugokuweb/)
+
+### Media Site
+
+- https://signal.diamond.jp/
