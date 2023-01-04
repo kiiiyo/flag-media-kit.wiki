@@ -14,6 +14,7 @@
 - [静的サイトをNext.jsとvanilla-extractで作成する](https://zenn.dev/kkoudev/articles/4f8022cbd53708)
 - [CSS in JSとしてVanilla-Extractを選んだ話と技術選定の記録の残し方](https://tech.plaid.co.jp/karte-blocks-vanilla-extract-adr)
 - [Theming a React Application with Vanilla Extract](https://formidable.com/blog/2021/vanilla-extract/)
+- [Creating a design system using Vanilla Extract CSS](https://whoisryosuke.com/blog/2022/creating-a-design-system-using-vanilla-extract-css/)
 
 ## Design
 
