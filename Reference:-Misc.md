@@ -12,6 +12,7 @@
 - [Usage with storybook](https://github.com/vanilla-extract-css/vanilla-extract/discussions/371#discussioncomment-4499127)
 - [React(Next.js) + vanilla-extractにstorybookを導入する](https://qiita.com/tsuka8888/items/b2cc1e53af245e387933)
 - [静的サイトをNext.jsとvanilla-extractで作成する](https://zenn.dev/kkoudev/articles/4f8022cbd53708)
+- [CSS in JSとしてVanilla-Extractを選んだ話と技術選定の記録の残し方](https://tech.plaid.co.jp/karte-blocks-vanilla-extract-adr)
 
 ## Design
 
