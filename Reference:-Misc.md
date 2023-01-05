@@ -29,3 +29,4 @@
 - https://www.neweconomy.jp/
 - https://signal.diamond.jp/
 - [The Github Blog](https://github.blog/)
+- [CX Clip](https://cxclip.karte.io/)
