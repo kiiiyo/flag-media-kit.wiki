@@ -18,6 +18,7 @@
 ### Misc
 
 - [shiki](https://github.com/shikijs/shiki)
+  -  syntax highlighter.
 
 ## Design
 
