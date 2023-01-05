@@ -35,4 +35,5 @@
 - [XD](https://exp-d.com/)
 - [デジタル庁](https://www.digital.go.jp/)
 - [LINE CREATIVE](https://creative.line.me/ja/)
+- [Medium](https://medium.com/)
 
