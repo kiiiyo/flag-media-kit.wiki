@@ -19,6 +19,8 @@
 
 - [shiki](https://github.com/shikijs/shiki)
   -  syntax highlighter.
+- [Gelato UI](https://github.com/whoisryosuke/gelato-ui)
+
 
 ## Design
 
