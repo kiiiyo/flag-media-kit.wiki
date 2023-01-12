@@ -25,7 +25,10 @@
 ## Design
 
 - [DesignSystems.com](https://www.designsystems.com/)
-- https://designsystem.raksul.com/
+- [Primer](https://primer.style/)
+- [Spectrum](https://spectrum.adobe.com/)
+- [Spectrum](https://spectrum.adobe.com/)
+- [Kamii](https://designsystem.raksul.com/)
 
 ### UI
 
