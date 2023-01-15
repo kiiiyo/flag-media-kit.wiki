@@ -3,17 +3,15 @@
 
 ## Reference
 
-- 📦 Node Packages
 
+### Framework
 
-## Framework
-
-### Next.js
+#### Next.js
 
 - [静的サイトをNext.jsとvanilla-extractで作成する](https://zenn.dev/kkoudev/articles/4f8022cbd53708)
 - [Next.js 13 app directory で記事投稿サイトを作ってみよう](https://zenn.dev/azukiazusa/articles/next-js-app-dir-tutorial)
 
-### Vanilla Extract
+#### Vanilla Extract
 
 - [Usage with storybook](https://github.com/vanilla-extract-css/vanilla-extract/discussions/371#discussioncomment-4499127)
 - [React(Next.js) + vanilla-extractにstorybookを導入する](https://qiita.com/tsuka8888/items/b2cc1e53af245e387933)
@@ -29,7 +27,7 @@
 - [Gelato UI](https://github.com/whoisryosuke/gelato-ui)
 
 
-## Design
+### Design
 
 - [DesignSystems.com](https://www.designsystems.com/)
 - [Primer](https://primer.style/)
