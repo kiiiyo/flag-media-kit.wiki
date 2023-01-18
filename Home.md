@@ -33,8 +33,8 @@
 - [Primer](https://primer.style/)
 - [Spectrum](https://spectrum.adobe.com/)
 - [Line](https://designsystem.line.me/)
+- [Atlassian Design Systems](https://atlassian.design/)
 - [Kamii](https://designsystem.raksul.com/)
-- [Atlassian Design](https://atlassian.design/)
 
 
 ### UI
