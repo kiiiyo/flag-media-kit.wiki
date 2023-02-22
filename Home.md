@@ -24,6 +24,8 @@
 
 - [microcms-blog](https://github.com/microcmsio/microcms-blog)
 - [nextjs-microcms-blog](https://github.com/dc7290/nextjs-microcms-blog)
+- [y-hiraoka/nextjs-appdir-simple-blog-cms](https://github.com/y-hiraoka/nextjs-appdir-simple-blog-cms)
+
 
 
 ### Misc
