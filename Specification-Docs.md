@@ -10,7 +10,7 @@ Specification docs.
 - Article
 
 
-|Name|Type|
-|---|---|
-|aaa|aaa|
+| Name | Type | Optional | Example | Description
+|---|---|---|---|---|
+|aaa|aaa|aaa|aaa|aaa|
 
