@@ -31,6 +31,7 @@ Specification docs.
 | slug | ー | ー | ー | ー |
 | name | ー | ー | ー | ー |
 | description | ー | ー | ー | ー |
+| sortOrder | ー | ー | ー | ー |
 | createdAt | ー | ー | ー | ー |
 | updatedAt | ー | ー | ー | ー |
 | publishedAt | ー | ー | ー | ー |
@@ -44,6 +45,7 @@ Specification docs.
 | slug | ー | ー | ー | ー |
 | name | ー | ー | ー | ー |
 | description | ー | ー | ー | ー |
+| sortOrder | ー | ー | ー | ー |
 | createdAt | ー | ー | ー | ー |
 | updatedAt | ー | ー | ー | ー |
 | publishedAt | ー | ー | ー | ー |
