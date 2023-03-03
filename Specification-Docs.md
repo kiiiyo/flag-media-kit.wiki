@@ -9,8 +9,13 @@ Specification docs.
 
 ### Article
 
+| Name | Type | Optional | Example | Description
+|---|---|---|---|---|
+| ー | ー | ー | ー | ー |
+
+### Category
 
 | Name | Type | Optional | Example | Description
 |---|---|---|---|---|
-|aaa|aaa|aaa|aaa|aaa|
+| ー | ー | ー | ー | ー |
 
