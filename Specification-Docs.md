@@ -11,7 +11,17 @@ Specification docs.
 
 | Name | Type | Optional | Example | Description
 |---|---|---|---|---|
-| ー | ー | ー | ー | ー |
+| id | ー | ー | ー | ー |
+| slug | ー | ー | ー | ー |
+| title | ー | ー | ー | ー |
+| description | ー | ー | ー | ー |
+| imageUrl | ー | ー | ー | ー |
+| category | ー | ー | ー | ー |
+| tags | ー | ー | ー | ー |
+| author | ー | ー | ー | ー |
+| createdAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
 
 ### Category
 
