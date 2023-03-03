@@ -5,5 +5,12 @@ Specification docs.
 - Domain
 
 
-## Domain
+## Schema
+
+- Article
+
+
+|Title|アイテム|
+|---|---|
+|aaa|aaa|
 
