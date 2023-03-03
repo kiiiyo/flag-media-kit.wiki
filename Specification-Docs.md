@@ -27,11 +27,23 @@ Specification docs.
 
 | Name | Type | Optional | Example | Description
 |---|---|---|---|---|
-| ー | ー | ー | ー | ー |
+| id | ー | ー | ー | ー |
+| slug | ー | ー | ー | ー |
+| name | ー | ー | ー | ー |
+| description | ー | ー | ー | ー |
+| createdAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
 
 
 ### Tag
 
 | Name | Type | Optional | Example | Description
 |---|---|---|---|---|
-| ー | ー | ー | ー | ー |
+| id | ー | ー | ー | ー |
+| slug | ー | ー | ー | ー |
+| name | ー | ー | ー | ー |
+| description | ー | ー | ー | ー |
+| createdAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
+| updatedAt | ー | ー | ー | ー |
