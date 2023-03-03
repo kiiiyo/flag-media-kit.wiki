@@ -21,7 +21,7 @@ Specification docs.
 | author | ー | ー | ー | ー |
 | createdAt | ー | ー | ー | ー |
 | updatedAt | ー | ー | ー | ー |
-| updatedAt | ー | ー | ー | ー |
+| publishedAt | ー | ー | ー | ー |
 
 ### Category
 
@@ -33,7 +33,7 @@ Specification docs.
 | description | ー | ー | ー | ー |
 | createdAt | ー | ー | ー | ー |
 | updatedAt | ー | ー | ー | ー |
-| updatedAt | ー | ー | ー | ー |
+| publishedAt | ー | ー | ー | ー |
 
 
 ### Tag
@@ -46,4 +46,4 @@ Specification docs.
 | description | ー | ー | ー | ー |
 | createdAt | ー | ー | ー | ー |
 | updatedAt | ー | ー | ー | ー |
-| updatedAt | ー | ー | ー | ー |
+| publishedAt | ー | ー | ー | ー |
