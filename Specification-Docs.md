@@ -10,7 +10,7 @@ Specification docs.
 - Article
 
 
-|Name|アイテム|
+|Name|Type|
 |---|---|
 |aaa|aaa|
 
