@@ -7,7 +7,7 @@ Specification docs.
 
 ## Schema
 
-- Article
+### Article
 
 
 | Name | Type | Optional | Example | Description
